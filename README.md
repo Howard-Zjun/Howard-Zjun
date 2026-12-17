@@ -1,6 +1,19 @@
-# Hello there 👋
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;This+is+Howard;iOS+Developer;iOS+%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88;Nice+to+meet+you!&center=true&size=30" alt="Typing SVG">
+  </a>
+</h1>
+<p align="center">
+  <strong>你好，我是曾嘉俊 👋</strong><br>
+  本科毕业于惠州学院网络工程专业。<br>
+  我是一名 iOS 开发工程师，<br>
+  主要使用 Swift、Objective-C 开发 iOS 应用，涉及 iPhone、iPad，也开发过 Mac 应用。<br>
+  同时了解 Flutter 框架。<br>
+  我把开发中遇到的问题整理成可复用的组件和工程笔记。<br>
+  <br>
+  📫 联系我：<a href="mailto:2548795196@qq.com">2548795196@qq.com</a>
+</p>
 
-你好，我是 Howard。我主要做 iOS 开发，使用 Swift、Objective-C 和 UIKit，也会用 AppKit 开发 macOS 工具。我把开发中遇到的问题整理成可复用的组件和工程笔记。
 
 ## 技术栈
 
@@ -12,33 +25,6 @@
   <code><img width="28" height="28" alt="C++" title="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"></code>
   <code><img width="28" height="28" alt="C" title="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"></code>
 </p>
-
-## 过往项目
-
-<a href="https://github.com/Howard-Zjun/ExamQuestionType" title="ExamQuestionType">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ExamQuestionType&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="ExamQuestionType 仓库卡片" />
-</a>
-
-<a href="https://github.com/Howard-Zjun/ResourceTransferKit" title="ResourceTransferKit">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ResourceTransferKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="ResourceTransferKit 仓库卡片" />
-</a>
-
-<a href="https://github.com/Howard-Zjun/TextHitKit" title="TextHitKit">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TextHitKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TextHitKit 仓库卡片" />
-</a>
-
-<a href="https://github.com/Howard-Zjun/MacToolKit" title="MacToolKit">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=MacToolKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="MacToolKit 仓库卡片" />
-</a>
-
-<a href="https://github.com/Howard-Zjun/TemplateFlow" title="TemplateFlow">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TemplateFlow&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TemplateFlow 仓库卡片" />
-</a>
-
-<a href="https://github.com/Howard-Zjun/TopologyNetwork" title="TopologyNetwork">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TopologyNetwork&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TopologyNetwork 仓库卡片" />
-</a>
-
 ## 知识库
 
 - [iOS-Engineering-Knowledge-Base](https://github.com/Howard-Zjun/iOS-Engineering-Knowledge-Base)
