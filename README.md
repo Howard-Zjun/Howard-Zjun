@@ -15,36 +15,28 @@
 
 ## 过往项目
 
-<a href="https://github.com/Zhenye-Na/DA-RNN">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=zhenye-na&repo=DA-RNN&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="DA-RNN" />
-</a>
-
-<a href="https://github.com/Zhenye-Na/crnn-pytorch">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=zhenye-na&repo=crnn-pytorch&show_icons=true&line_height=27&title_color=6aa6f8&text_color=8a919a&icon_color=6aa6f8&bg_color=22272e" alt="crnn-pytorch" />
-</a>
-
 <a href="https://github.com/Howard-Zjun/ExamQuestionType" title="ExamQuestionType">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ExamQuestionType&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="ExamQuestionType 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ExamQuestionType&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="ExamQuestionType 仓库卡片" />
 </a>
 
 <a href="https://github.com/Howard-Zjun/ResourceTransferKit" title="ResourceTransferKit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ResourceTransferKit&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="ResourceTransferKit 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=ResourceTransferKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="ResourceTransferKit 仓库卡片" />
 </a>
 
 <a href="https://github.com/Howard-Zjun/TextHitKit" title="TextHitKit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TextHitKit&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="TextHitKit 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TextHitKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TextHitKit 仓库卡片" />
 </a>
 
 <a href="https://github.com/Howard-Zjun/MacToolKit" title="MacToolKit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=MacToolKit&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="MacToolKit 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=MacToolKit&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="MacToolKit 仓库卡片" />
 </a>
 
 <a href="https://github.com/Howard-Zjun/TemplateFlow" title="TemplateFlow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TemplateFlow&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="TemplateFlow 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TemplateFlow&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TemplateFlow 仓库卡片" />
 </a>
 
 <a href="https://github.com/Howard-Zjun/TopologyNetwork" title="TopologyNetwork">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TopologyNetwork&amp;bg_color=00000000&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_color=d1d9e0&amp;border_radius=6&amp;description_lines_count=2" alt="TopologyNetwork 仓库卡片">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Howard-Zjun&amp;repo=TopologyNetwork&amp;show_icons=true&amp;line_height=27&amp;title_color=6aa6f8&amp;text_color=8a919a&amp;icon_color=6aa6f8&amp;bg_color=22272e" alt="TopologyNetwork 仓库卡片" />
 </a>
 
 ## 知识库
